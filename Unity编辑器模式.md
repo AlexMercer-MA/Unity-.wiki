@@ -2,11 +2,11 @@ https://author.baidu.com/home/1552398332532136
 http://www.xuanyusong.com/archives/2202  
 https://blog.csdn.net/qq_33337811/article/details/61920340  
 
+# Attributes属性    
 Attributes属性：  
 属于U3D的RunTimeClass，所以要加上命名空间：   
 using UnityEngine;   
 using System.Collections;  
-
 
 1.AddComponentMenu   
 将一个脚本添加到 Component 菜单中，然后你便可以通过 Component ->（你设置的名字）为一个选中的游戏对象创建该脚本  
@@ -32,8 +32,19 @@ using System.Collections;
 在启动Unity的时候运行编辑器脚本  
 [InitializeOnLoad]  
 
+将部分代码仅在Unity编辑模式下执行  
+#if UNITY_EDITOR  
+    //Code......  
+#endif  
 
-生命周期函数  
+
+
+# Editor，生命周期函数  
+Editor.OnSceneGUI()  
+在编辑模式下，在XXX时机更新  
+
+  
+# MonoBehaviour，生命周期函数  
 MonoBehaviour.OnDrawGizmos()  
 在任何状态（编辑&游戏模式）每帧调用，用来更新全部游戏物体的Gizmos相关逻辑  
 MonoBehaviour.OnDrawGizmosSelected()  
