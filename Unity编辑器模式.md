@@ -32,3 +32,12 @@ using System.Collections;
 在启动Unity的时候运行编辑器脚本  
 [InitializeOnLoad]  
 
+
+生命周期函数  
+MonoBehaviour.OnDrawGizmos()  
+在任何状态（编辑&游戏模式）每帧调用，用来更新全部游戏物体的Gizmos相关逻辑  
+MonoBehaviour.OnDrawGizmosSelected()  
+在任何状态（编辑&游戏模式）每帧调用，用来更新所选中游戏物体的Gizmos相关逻辑  
+
+Gizmos.color = Color.white; //设置绘制颜色  
+Gizmos.DrawLine() //设置绘制线  
